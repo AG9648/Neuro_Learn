@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container" style="display: flex; flex-direction: column; align-items: center; text-align: center; max-width: 800px; margin: 40px auto; background: var(--card-bg); padding: 40px; border-radius: 20px; box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.05);">
+    <h1>Welcome to Neuro_Learn</h1>
+    <h2 style="margin-bottom: 20px;">The Accessible Reader Platform</h2>
+    
+    <p style="font-size: 1.2rem; margin-bottom: 30px;">
+        Neuro_Learn is designed to make reading fun, easy, and comfortable for everyone. 
+        Whether you struggle with confusing letters, visual crowding, or simply want a distraction-free environment, 
+        our tools adapt the text to your unique needs!
+    </p>
+    
+    <div style="display: flex; gap: 20px; flex-wrap: wrap; justify-content: center;">
+        <a href="{{ url_for('reader') }}" class="btn btn-primary" style="text-decoration: none;">Try the Reader Tool Now</a>
+        <a href="{{ url_for('about') }}" class="btn btn-secondary" style="text-decoration: none;">Learn More About Us</a>
+    </div>
+</div>
+{% endblock %}
